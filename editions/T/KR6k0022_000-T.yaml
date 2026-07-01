@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0022/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 薩婆多部毘尼摩得勒伽
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T23/T23n1441.xml
+    old_id: T23n1441
+hash: sha256:85a2b27d7379d28cfc84b04903f820d8d3daeb9f332206015aff6ea779d9b9f4

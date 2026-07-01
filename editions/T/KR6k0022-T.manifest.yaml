@@ -1,0 +1,498 @@
+canonical_identifier: bkk:krp/KR6k0022/T/v1
+canonical_location: https://kanripo.org/bkk/KR6k0022/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 薩婆多部毘尼摩得勒伽
+  identifiers:
+    krp: KR6k0022
+    cbeta: T23n1441
+    cbeta_old_id: T23n1441
+    authorityid: CA0002700
+    json_key: T1441
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T23/T23n1441.xml
+    old_id: T23n1441
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0022_000-T.yaml, hash: 'sha256:85a2b27d7379d28cfc84b04903f820d8d3daeb9f332206015aff6ea779d9b9f4'}
+  - {seq: 1, filename: KR6k0022_001-T.yaml, hash: 'sha256:be2e132e9a073eb4427c799dd761908a83596e1294f929e883693319c4086174'}
+  - {seq: 2, filename: KR6k0022_002-T.yaml, hash: 'sha256:3e3859fbd05de5028515ee6c17f94981a408bb69345feb853b663c7b3e55907e'}
+  - {seq: 3, filename: KR6k0022_003-T.yaml, hash: 'sha256:d569d3400dc5937b0bc3e208f7dd41188497b11d1675ac7e2f579e857e978382'}
+  - {seq: 4, filename: KR6k0022_004-T.yaml, hash: 'sha256:a4a88c729112900d17370047b677985f13e12665518e8e37f3f64b1f483b74c3'}
+  - {seq: 5, filename: KR6k0022_005-T.yaml, hash: 'sha256:9b750c1e73a7bf404230366f5f98a8c9f1b7f09f4fe252445a4b2451cfa56944'}
+  - {seq: 6, filename: KR6k0022_006-T.yaml, hash: 'sha256:8484dfb6635cabe5e8a14d7b50f38a76b0ce1c9c65a156976a431e4a040d1f56'}
+  - {seq: 7, filename: KR6k0022_007-T.yaml, hash: 'sha256:e7789ca8a2896e5e8e0bda207f93cb6afec0d37ea292c91f66748fb628b61257'}
+  - {seq: 8, filename: KR6k0022_008-T.yaml, hash: 'sha256:4e60b01f76750efef15b5aabefe8755dcef14d8c7854076120767dcfa841f6a2'}
+  - {seq: 9, filename: KR6k0022_009-T.yaml, hash: 'sha256:eab2657855849becf2fd8bd61261e2dbb1e035e902131af68a5828ee90b6a1ad'}
+  - {seq: 10, filename: KR6k0022_010-T.yaml, hash: 'sha256:28331f2445a6ce8bb40ce5a17b584f7088c34d13c81f3f5bf9cc238d46160bc1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0022_000-T.markers.yaml, hash: 'sha256:9402071a664d0af28e88cf5367bd7a0248b62a7ede6f04e90bdfad360e449d16'}
+  - {seq: 1, role: markers, filename: assets/KR6k0022_001-T.markers.yaml, hash: 'sha256:d6778386fb07bb167b6bc2c79521b958f48b32d58aef4b176afe7355a3eaf462'}
+  - {seq: 2, role: markers, filename: assets/KR6k0022_002-T.markers.yaml, hash: 'sha256:75db7a708c6383b7f353d9e8d846b323f552938018ce866e7ed52a20f61ab1b3'}
+  - {seq: 3, role: markers, filename: assets/KR6k0022_003-T.markers.yaml, hash: 'sha256:5aac41fec002217dde0d2ff7b4fd56da58b81d3e626c0948302be6f06d4f264f'}
+  - {seq: 4, role: markers, filename: assets/KR6k0022_004-T.markers.yaml, hash: 'sha256:bac38a41d4f67087cb77b6b361a4c909f5e7e1fdb9474105aab77849cccc3f99'}
+  - {seq: 5, role: markers, filename: assets/KR6k0022_005-T.markers.yaml, hash: 'sha256:cceb90853ba0add6760b108f9f181efcd9011fbdff2e62d1f5e1cf72b3b867ff'}
+  - {seq: 6, role: markers, filename: assets/KR6k0022_006-T.markers.yaml, hash: 'sha256:ef4359462c0709fd1d4c64b0147ef8b8e699393926557f39de564a7c6b65ad05'}
+  - {seq: 7, role: markers, filename: assets/KR6k0022_007-T.markers.yaml, hash: 'sha256:2c7df6060072d306ffa86f2c6209d1847ef7c39ac96cd82e4e52e940d41833cb'}
+  - {seq: 8, role: markers, filename: assets/KR6k0022_008-T.markers.yaml, hash: 'sha256:fb37847bf5eb8d0be7fdd85d5d3aaf9a592355d13b8cff049cfd68e715448c2f'}
+  - {seq: 9, role: markers, filename: assets/KR6k0022_009-T.markers.yaml, hash: 'sha256:a264c036e22aa22f2c2ee8169e86e9cf05e6dbfde4bf21fede71ac6d492de2b5'}
+  - {seq: 10, role: markers, filename: assets/KR6k0022_010-T.markers.yaml, hash: 'sha256:a1eea5294061e81822f69858a64ab674f1e00ba5927a22dfb416f77e9696b506'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0022_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 8366
+  label: 薩婆多部毘尼摩得勒伽卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0022_T_001-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 初毘尼眾事分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0022_T_001-mulu-2
+    span:
+    - body
+    - 6038
+    - 6038
+  label: 2 問四波羅夷初
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0022_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8430
+  label: 薩婆多部毘尼摩得勒伽卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0022_T_002-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 3 問十三僧伽婆尸沙初
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0022_T_002-mulu-2
+    span:
+    - body
+    - 1475
+    - 1475
+  label: 4 問二不定法
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0022_T_002-mulu-3
+    span:
+    - body
+    - 1833
+    - 1833
+  label: 5 問三十事初
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0022_T_002-mulu-4
+    span:
+    - body
+    - 4226
+    - 4226
+  label: 6 問九十事初
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0022_T_002-mulu-5
+    span:
+    - body
+    - 4226
+    - 4226
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 8075
+  label: 薩婆多部毘尼摩得勒伽卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-1
+    span:
+    - body
+    - 1499
+    - 1499
+  label: 7 問四波羅提提舍尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-2
+    span:
+    - body
+    - 1842
+    - 1842
+  label: 8 七滅諍
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-3
+    span:
+    - body
+    - 1978
+    - 1978
+  label: 9 問受戒事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-4
+    span:
+    - body
+    - 2881
+    - 2881
+  label: 10 問布薩事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-5
+    span:
+    - body
+    - 3232
+    - 3232
+  label: 11 問自恣法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-6
+    span:
+    - body
+    - 3548
+    - 3548
+  label: 12 問安居法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-7
+    span:
+    - body
+    - 3696
+    - 3696
+  label: 13 問藥法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-8
+    span:
+    - body
+    - 3850
+    - 3850
+  label: 14 問衣法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-9
+    span:
+    - body
+    - 3960
+    - 3960
+  label: 15 問受迦絺那衣法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-10
+    span:
+    - body
+    - 4289
+    - 4289
+  label: 16 問俱舍彌事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-11
+    span:
+    - body
+    - 4424
+    - 4424
+  label: 17 問羯磨事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-12
+    span:
+    - body
+    - 4616
+    - 4616
+  label: 18 問覆藏僧殘事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-13
+    span:
+    - body
+    - 4919
+    - 4919
+  label: 19 問遮布薩事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-14
+    span:
+    - body
+    - 5062
+    - 5062
+  label: 20 問臥具事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-15
+    span:
+    - body
+    - 5157
+    - 5157
+  label: 21 問滅諍事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-16
+    span:
+    - body
+    - 5285
+    - 5285
+  label: 22 問破僧事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-17
+    span:
+    - body
+    - 5337
+    - 5337
+  label: 23 問覆缽事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-18
+    span:
+    - body
+    - 5508
+    - 5508
+  label: 24 毘尼摩得勒伽雜事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0022_T_003-mulu-19
+    span:
+    - body
+    - 5508
+    - 5508
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0022_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 8500
+  label: 薩婆多部毘尼摩得勒伽卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0022_T_004-mulu-1
+    span:
+    - body
+    - 1577
+    - 1577
+  label: 25 盜事
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0022_T_004-mulu-2
+    span:
+    - body
+    - 1577
+    - 1577
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0022_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 8681
+  label: '薩婆多部毘尼摩得勒伽卷第
+
+    五'
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0022_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 8845
+  label: 薩婆多部毘尼摩得勒伽卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0022_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 8229
+  label: 薩婆多部毘尼摩得勒伽卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0022_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 7324
+  label: 薩婆多部毘尼摩得勒伽卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0022_T_008-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 26 優波離問波羅夷
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0022_T_008-mulu-2
+    span:
+    - body
+    - 4777
+    - 4777
+  label: 27 問十三僧伽婆尸沙
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0022_T_008-mulu-3
+    span:
+    - body
+    - 4777
+    - 4777
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0022_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 6067
+  label: 薩婆多部毘尼摩得勒伽卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0022_T_009-mulu-1
+    span:
+    - body
+    - 490
+    - 490
+  label: 28 問三十事
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0022_T_009-mulu-2
+    span:
+    - body
+    - 3489
+    - 3489
+  label: 29 問波夜提
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0022_T_009-mulu-3
+    span:
+    - body
+    - 3489
+    - 3489
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6k0022_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 5817
+  label: 薩婆多部毘尼摩得勒伽卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6k0022_T_010-mulu-1
+    span:
+    - body
+    - 5548
+    - 5548
+  label: 30 問波羅提提舍尼事
+  type: mulu
+  level: 1
+hash: sha256:41033a1b59be08bd10a4d5de4b917c8f287cc84faabf9aff06e5255a32fae76c
